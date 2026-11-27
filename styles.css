@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+body, html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(256.23deg, #d9d4ca 0%, #eeece3 100%);
+}
+nav {
+    display: flex;
+    padding-top: 66px;
+}
+nav .NavContainer {
+    display: flex;
+    justify-content:space-around;
+    width: 100%;
+}
+nav .NavContainer .LeftNavContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 963px; /* width: 50%; */
+    padding-left: 34px;
+}
+.LeftNavContainer .Logo img {
+    width: 78px;
+}
+nav .NavContainer .RightNavContainer {
+    display: flex;
+    width: 389px;/* width: 21%; */
+    justify-content:space-evenly;
+    align-items: center;
+}
+.NavContainer .RightNavContainer span.LoginText {
+    position: relative;
+    z-index: 10;
+}
+.RightNavContainer .LoginText span.BackgroundLogin {
+    position: absolute;
+    width: 90px;
+    border-radius: 50px;
+    height: 42px;
+    background: lightgrey;
+    right: -29px;
+    top: -11px;
+    z-index: -1;
+}
+.NavContainer .RightNavContainer span.GetStarted {
+    position: relative;
+    z-index: 10;
+}
+.RightNavContainer .GetStarted span.BackgroundGetStarted {
+    position: absolute;
+    width: 102px;
+    border-radius: 50px;
+    height: 42px;
+    background: lightgrey;
+    right: -17px;
+    top: -11px;
+    z-index: -1;
+}
+.NavContainer .RightNavContainer span.Magnifier {
+    position: relative;
+    z-index: 10;
+}
+.Magnifier img {
+    width: 18px;
+}
+.RightNavContainer .Magnifier span.BackgroundMagnifier {
+    position: absolute;
+    width: 50px;
+    border-radius: 50px;
+    height: 42px;
+    background: lightgrey;
+    right: -17px;
+    top: -11px;
+    z-index: -1;
+}
+/*  First Section */
+.FirstSection {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 147px;
+}
+.FirstSectionContainer {
+    display: flex;
+    width: 90%;
+    padding-top: 112px;
+}
+.LeftContainer {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    /* height: 452px; nog niet zeker van deze styling */
+}
+.LeftContainer p {
+    letter-spacing: -0.04em;
+    font-size: 1.3rem;
+    font-weight: 300;
+    line-height: 1.8rem;
+    padding-bottom: 52px;/*netgedaan*/
+}
+h1 {
+    letter-spacing: -.04em;
+    font-size: 4.0rem;
+    font-weight: 300;
+    line-height: 4.3rem;
+    padding-bottom: 40px;/*netgedaan*/
+}
+.LeftContainer .GetStarted1 {
+    position: relative;
+    z-index: 10;
+    color: white;
+    padding-left: 29px;
+    font-weight: bold;
+    font-size: 1.0rem;
+    padding-top: 1px;
+}
+.LeftContainer .GetStarted1Login {
+    position: absolute;
+    width: 162px;
+    border-radius: 50px;
+    height: 46px;
+    background: Black;
+    left: 0px;
+    top: -11px;
+    z-index: -1;
+}
+.rightcontainer {
+    width: 50%;
+    padding-left: 59px;
+    align-self: center;
+    display: flex;
+}
+img.image {
+    width: 100%;
+    max-height: 427px;
+    border-radius: 35px;
+}
+/*SecondSectionContainer */
+.SecondSection {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    background: #f5f4f0;
+}
+.SecondSectionContainer {
+    display: flex;
+    width: 90%;
+    flex-wrap: wrap;
+}
+.SecondSectionContainer span {
+    width: 154px;
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+.SecondSectionContainer span img {
+    width: 100px;
+    height: 50px;
+}
+.SecondSectionContainerText {
+    width: 275px!important;
+    color:#a64129;
+}
+
+@media only screen and (max-width: 1519px) {
+    .SecondSectionContainer span {
+        padding-bottom: 12px;     
+    }
+    .SecondSectionContainer {
+        padding-top: 30px;
+        padding-bottom: 20px;
+    }
+}
+@media only screen and (max-width: 768px) {
+    .FirstSectionContainer {
+        flex-direction: column!important;
+    }
+    .LeftContainer {
+        width: 100%!important;
+        padding-bottom: 55px;
+    }
+    .rightcontainer {
+        width: 100%!important;
+        padding-left: 0px;
+    }
+}
+@media only screen and (max-width: 1440px) {
+    h1 {
+    Width: 412px;
+  }
+}
+@media only screen and (max-width: 1119px) {
+  .Employees, .Executives, .Investors, .Tools, .Resources, .Maeve, .LoginText,
+  .Magnifier {
+    display: none!important;
+  }
+  .RightNavContainer {
+    justify-content: right!important;
+  }
+  .NavContainer .RightNavContainer span.GetStarted {
+    margin-right: 32px;
+  }
+  h1 { 
+    font-size: 2.8rem;
+    line-height: 3.3rem;
+    width: auto;
+    padding-bottom: 30px;
+  }
+  .LeftContainer {
+    width: 45%;
+  }
+  .rightcontainer {
+    width: 55%;
+  }
+  .LeftContainer .GetStarted1Login {
+    padding-top: 14px;
+  }
+  .LeftContainer p {
+    padding-bottom: 35px;
+  }
+}
