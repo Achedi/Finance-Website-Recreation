@@ -170,7 +170,7 @@ span.SecondSectionContainerText {
     padding-bottom: 47px;
 }
 
-@media only screen and (max-width: 1394px) {
+@media only screen and (max-width: 1409px) {
     .SecondSection {
         padding-bottom: 37px;
     }
