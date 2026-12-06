@@ -29,7 +29,7 @@ nav .NavContainer .LeftNavContainer {
 }
 nav .NavContainer .RightNavContainer {
     display: flex;
-    width: 389px;/* width: 21%; */
+    width: 513px;/* width: 21%; */
     justify-content:space-evenly;
     align-items: center;
 }
@@ -195,6 +195,51 @@ span.SecondSectionContainerText {
         width: 100%!important;
         padding-left: 0px;
     }
+
+/*begin testing code*/
+    .FirstSection {
+        display: flex;
+        justify-content: center;
+        padding-bottom: 86px;
+    }
+
+    .FirstSectionContainer {
+        display: flex;
+        width: 90%;
+        padding-top: 63px;
+    }
+    @media only screen and (max-width: 768px) {
+        .LeftContainer {
+            width: 100%!important;
+            padding-bottom: 89px;
+        }
+    }
+    .LeftContainer .GetStarted1 {
+        position: relative;
+        z-index: 10;
+        color: white;
+        padding-left: 29px;
+        font-weight: bold;
+        font-size: 1.0rem;
+        padding-top: 28px;
+    }
+    .LeftContainer .GetStarted1Login
+    {
+        position: absolute;
+        width: 162px;
+        border-radius: 50px;
+        height: 46px;
+        background: Black;
+        left: 0px;
+        top: 14px;
+        z-index: -1;
+    }
+    @media only screen and (max-width: 1119px) {
+        .LeftContainer .GetStarted1Login {
+            padding-top: 14px;
+        }
+    }
+/*Einde testing code*/
 }
 @media only screen and (max-width: 1440px) {
     h1 {
